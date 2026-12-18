@@ -1,0 +1,12 @@
+{
+  "$schema": "https://docs.renovatebot.com/renovate-schema.json",
+  "packageRules": [
+    {
+      "description": "Group Slidev packages that share a release train",
+      "matchDatasources": ["npm"],
+      "matchPackageNames": ["@slidev/cli", "@slidev/client", "@slidev/types"],
+      "groupName": "slidev",
+      "groupSlug": "slidev"
+    }
+  ]
+}
