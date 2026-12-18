@@ -1,0 +1,23 @@
+name: Validate Renovate presets
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+
+permissions:
+  contents: read
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7.0.1
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v7.2.0
+        with:
+          node-version: 26.15.1
+          package-manager-cache: false
+      - name: Validate all presets
+        run: npm exec --yes --package renovate@45.41.1 -- renovate-config-validator --strict --no-global ./*.json
