@@ -19,5 +19,6 @@ jobs:
         with:
           node-version: 26.15.1
           package-manager-cache: false
+      - run: npm ci
       - name: Validate all presets
-        run: npm exec --yes --package renovate@45.41.1 -- renovate-config-validator --strict --no-global ./*.json
+        run: npm run validate
