@@ -5,6 +5,6 @@
     "validate": "find . -maxdepth 1 -name '*.json' ! -name package.json ! -name package-lock.json -exec renovate-config-validator --strict --no-global .github/renovate.json5 {} +"
   },
   "devDependencies": {
-    "renovate": "45.41.1"
+    "renovate": "45.49.2"
   }
 }
